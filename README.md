@@ -60,11 +60,11 @@ sepa = client.generate_sepa_qr(
 print(sepa["payload"])
 ```
 
-## Quickstart — n8n Automation Template
+## Quickstart — n8n Automation Template & Postman Collection
 
-1. Download [`n8n/verifactu-sepa-invoice-workflow.json`](./n8n/verifactu-sepa-invoice-workflow.json).
-2. In n8n, open **Workflows → Import from File**.
-3. Replace `SPECGRID-REPLACE-WITH-YOUR-POLAR-KEY` with your live `SPECGRID-...` key (or switch headers to `X-RapidAPI-Key`).
+1. **n8n Workflow:** Download [`n8n/verifactu-sepa-invoice-workflow.json`](./n8n/verifactu-sepa-invoice-workflow.json), open **Workflows → Import from File**, and replace `SPECGRID-REPLACE-WITH-YOUR-POLAR-KEY` with your live `SPECGRID-...` key (or `X-RapidAPI-Key`).
+2. **Postman / Insomnia / Bruno / Hoppscotch:** Import [`postman/specgrid-eu-compliance.postman_collection.json`](./postman/specgrid-eu-compliance.postman_collection.json) (all 8 endpoints pre-populated with verified payloads) or load the CORS-enabled OpenAPI 3.0.3 schema directly from `https://eu.specgrid-api.workers.dev/openapi.json`.
+3. **AI / LLM Documentation:** Machine-readable docs available at `https://eu.specgrid-api.workers.dev/llms.txt`.
 
 ---
 
