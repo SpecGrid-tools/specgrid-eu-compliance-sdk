@@ -1,6 +1,6 @@
 # SpecGrid EU e-Invoicing & Compliance SDK (Node/TypeScript · Python · n8n)
 
-Zero-dependency official client SDKs and ready-to-import **n8n workflow templates** for the **[SpecGrid EU Compliance API](https://specgrid-eu-api.netlify.app)**:
+Zero-dependency official client SDKs and ready-to-import **n8n workflow templates** for the **[SpecGrid EU Compliance API](https://eu.specgrid-api.workers.dev)**:
 
 - **Spanish AEAT VeriFactu (RD 1007/2023 & Orden HAC/1177/2024):** Exact 8-field canonical `SHA-256` `Huella` chaining, chain tamper verification, `ValidarQR` URLs, printable Tributary QR SVG, and `RegistroAlta` XML generation.
 - **Peppol BIS Billing 3.0 (EN 16931 UBL 2.1) & Spanish Facturae 3.2.2:** JSON-to-UBL XML generation + cent-level mathematical & structural validation (`BR-CO-10..16`, XXE-hardened).
@@ -14,9 +14,9 @@ Zero-dependency official client SDKs and ready-to-import **n8n workflow template
 
 | Channel | Tier | Quota | Link |
 | :--- | :--- | :--- | :--- |
-| **Interactive Web Sandbox** | Free Browser Playground | Instant live JSON + SVG preview | [specgrid-eu-api.netlify.app](https://specgrid-eu-api.netlify.app) |
+| **Interactive Web Sandbox** | Free Browser Playground | Instant live JSON + SVG preview | [eu.specgrid-api.workers.dev](https://eu.specgrid-api.workers.dev) |
 | **RapidAPI Hub** | Basic `$0` / Pro `$15` / Ultra `$39` | `50` / `5,000` / `50,000` calls/mo | [RapidAPI Hub Listing](https://rapidapi.com/specgrid-specgrid-default/api/specgrid-eu-e-invoicing-verifactu-sepa-qr) |
-| **Direct API Key (Polar.sh)** | Starter `$15/mo` · Growth `$39/mo` | Instant `SPECGRID-...` Bearer Key | [Direct Polar Checkout](https://specgrid-eu-api.netlify.app/#pricing) |
+| **Direct API Key (Polar.sh)** | Starter `$15/mo` · Growth `$39/mo` | Instant `SPECGRID-...` Bearer Key | [Direct Polar Checkout](https://eu.specgrid-api.workers.dev/#pricing) |
 
 ---
 

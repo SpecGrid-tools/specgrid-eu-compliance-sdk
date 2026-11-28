@@ -5,7 +5,7 @@ if (!apiKey) {
   process.exit(1);
 }
 
-const resp = await fetch('https://specgrid-eu-api.netlify.app/api/v1/einvoice/generate', {
+const resp = await fetch('https://eu.specgrid-api.workers.dev/api/v1/einvoice/generate', {
   method: 'POST',
   headers: {
     'Content-Type': 'application/json',

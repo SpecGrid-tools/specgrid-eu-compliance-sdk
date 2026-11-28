@@ -1,6 +1,6 @@
 """
 SpecGrid EU Compliance & e-Invoicing Python 3 Zero-Dependency Client (v1.1.0).
-Portal: https://specgrid-eu-api.netlify.app
+Portal: https://eu.specgrid-api.workers.dev
 RapidAPI Hub: https://rapidapi.com/specgrid-specgrid-default/api/specgrid-eu-e-invoicing-verifactu-sepa-qr
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ class SpecGridClient:
         api_key: Optional[str] = None,
         rapidapi_key: Optional[str] = None,
         rapidapi_host: str = "specgrid-eu-e-invoicing-verifactu-sepa-qr.p.rapidapi.com",
-        base_url: str = "https://specgrid-eu-api.netlify.app",
+        base_url: str = "https://eu.specgrid-api.workers.dev",
     ) -> None:
         self.headers: Dict[str, str] = {"Content-Type": "application/json"}
         if rapidapi_key:

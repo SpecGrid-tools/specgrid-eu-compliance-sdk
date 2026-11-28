@@ -1,6 +1,6 @@
 /**
  * @specgrid/eu-compliance-sdk v1.1.0 (Zero-Dependency Node 20+ / TypeScript Client)
- * Portal & Live Sandbox: https://specgrid-eu-api.netlify.app
+ * Portal & Live Sandbox: https://eu.specgrid-api.workers.dev
  * RapidAPI Hub: https://rapidapi.com/specgrid-specgrid-default/api/specgrid-eu-e-invoicing-verifactu-sepa-qr
  */
 
@@ -23,7 +23,7 @@ export class SpecGridClient {
       this.headers['X-RapidAPI-Key'] = opts.rapidApiKey;
       this.headers['X-RapidAPI-Host'] = host;
     } else {
-      this.baseUrl = (opts.baseUrl || 'https://specgrid-eu-api.netlify.app').replace(/\/+$/, '');
+      this.baseUrl = (opts.baseUrl || 'https://eu.specgrid-api.workers.dev').replace(/\/+$/, '');
       if (opts.apiKey) {
         this.headers['Authorization'] = `Bearer ${opts.apiKey}`;
       }

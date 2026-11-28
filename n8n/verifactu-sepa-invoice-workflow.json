@@ -17,7 +17,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://specgrid-eu-api.netlify.app/api/v1/verifactu/fingerprint",
+        "url": "https://eu.specgrid-api.workers.dev/api/v1/verifactu/fingerprint",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -45,7 +45,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://specgrid-eu-api.netlify.app/api/v1/sepa/epc-qr",
+        "url": "https://eu.specgrid-api.workers.dev/api/v1/sepa/epc-qr",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [

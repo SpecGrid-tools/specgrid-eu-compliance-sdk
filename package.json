@@ -20,6 +20,6 @@
     "n8n",
     "eu-compliance"
   ],
-  "homepage": "https://specgrid-eu-api.netlify.app",
+  "homepage": "https://eu.specgrid-api.workers.dev",
   "license": "MIT"
 }
