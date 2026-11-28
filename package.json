@@ -1,0 +1,25 @@
+{
+  "name": "@specgrid/eu-compliance-sdk",
+  "version": "1.1.0",
+  "description": "Zero-dependency TypeScript/Node, Python & n8n SDK for AEAT VeriFactu SHA-256 & QR, Peppol UBL 2.1, Facturae 3.2.2, SEPA EPC QR, EU GPSR & IBAN/NIF validation.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "keywords": [
+    "verifactu",
+    "aeat",
+    "facturae",
+    "peppol",
+    "en16931",
+    "ubl",
+    "sepa-qr",
+    "epc069-12",
+    "gpsr",
+    "iban",
+    "nif",
+    "cif",
+    "n8n",
+    "eu-compliance"
+  ],
+  "homepage": "https://specgrid-eu-api.netlify.app",
+  "license": "MIT"
+}
