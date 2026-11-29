@@ -31,12 +31,14 @@ jobs:
             console.log('[OK] Valid JSON:', p);
           }
           "
-      - name: Check JS/MJS, Python & PHP client syntax
+      - name: Check JS/MJS, Python, PHP & Stdio MCP handshake
         run: |
           node --check examples/verifactu-quickstart.mjs
           node --check examples/peppol-ubl-quickstart.mjs
+          node --check mcp/specgrid-mcp-server.mjs
           python3 -m py_compile python/specgrid_client.py
           if command -v php >/dev/null 2>&1; then php -l php/SpecGridClient.php; fi
+          printf '{"jsonrpc":"2.0","id":1,"method":"initialize"}\n{"jsonrpc":"2.0","id":2,"method":"tools/list"}\n' | node mcp/specgrid-mcp-server.mjs | grep -q '"verifactu_fingerprint"'
       - name: Verify live SpecGrid Cloudflare Edge health endpoint
         run: |
           curl -fsS https://eu.specgrid-api.workers.dev/api/v1/health | grep -q '"ok":true'

@@ -1,4 +1,4 @@
-# SpecGrid EU e-Invoicing & Compliance SDK (Node/TS · Python · PHP · n8n · Make.com · Postman)
+# SpecGrid EU e-Invoicing & Compliance SDK + MCP Server (MCP · Node/TS · Python · PHP · n8n · Make.com)
 
 [![SDK & Templates CI](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
@@ -22,6 +22,42 @@ Zero-dependency official client SDKs, **Postman Collection v2.1**, and ready-to-
 | **Interactive Web Sandbox** | Free Browser Playground | Instant live JSON + SVG preview | [eu.specgrid-api.workers.dev](https://eu.specgrid-api.workers.dev) |
 | **RapidAPI Hub** | Basic `$0` / Pro `$15` / Ultra `$39` | `50` / `5,000` / `50,000` calls/mo | [RapidAPI Hub Listing](https://rapidapi.com/specgrid-specgrid-default/api/specgrid-eu-e-invoicing-verifactu-sepa-qr) |
 | **Direct API Key (Polar.sh)** | Starter `$15/mo` · Growth `$39/mo` | Instant `SPECGRID-...` Bearer Key | [Direct Polar Checkout](https://eu.specgrid-api.workers.dev/#pricing) |
+
+---
+
+## AI Agent Integration — MCP Server (Cursor · Claude Desktop · Windsurf · Antigravity)
+
+Give any LLM coding agent deterministic EU compliance tools (zero hash/math/XML hallucinations) using either **Remote Streamable HTTP** or our **Zero-Dependency Local Stdio Bridge**:
+
+### Option A: Remote Streamable HTTP (Recommended — Zero Install)
+```json
+{
+  "mcpServers": {
+    "specgrid-eu-compliance": {
+      "url": "https://eu.specgrid-api.workers.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer SPECGRID-YOUR-POLAR-KEY"
+      }
+    }
+  }
+}
+```
+
+### Option B: Local Zero-Dependency Stdio MCP Bridge (`mcp/specgrid-mcp-server.mjs`)
+```json
+{
+  "mcpServers": {
+    "specgrid-eu-compliance": {
+      "command": "node",
+      "args": ["/path/to/specgrid-eu-compliance-sdk/mcp/specgrid-mcp-server.mjs"],
+      "env": {
+        "SPECGRID_API_KEY": "SPECGRID-YOUR-POLAR-KEY"
+      }
+    }
+  }
+}
+```
+Exposes all 7 deterministic MCP tools: `verifactu_fingerprint`, `verifactu_verify_chain`, `einvoice_validate`, `einvoice_generate`, `sepa_epc_qr`, `tax_id_validate`, and `gpsr_compliance_pack`.
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "info": {
-    "name": "SpecGrid EU e-Invoicing & Regulatory Compliance API (v1.3.0)",
+    "name": "SpecGrid EU e-Invoicing & Regulatory Compliance API (v1.5.0)",
     "description": "Deterministic B2B REST API for European e-invoicing and regulatory compliance: Spanish AEAT VeriFactu SHA-256 hash chaining & Tributary QR generation (Orden HAC/1177/2024), EN 16931 Peppol BIS 3.0 UBL & Facturae 3.2.2 XML auditing and JSON-to-XML generation, EPC069-12 v002 SEPA Credit Transfer Payment QRs, EU GPSR (Regulation 2023/988) product safety packs, and IBAN / EU VAT / Spanish NIF-CIF-NIE checksum verification. Zero payload retention.\n\nGet a Polar.sh API key ($15/mo Starter or $39/mo Growth): https://buy.polar.sh/polar_cl_9MGwGCdbGGuIjdfeMwOUN8Mql2VCSeF5QCCYG13IOw1\nOr test free (50 req/mo) on RapidAPI Hub: https://rapidapi.com/specgrid-specgrid-default/api/specgrid-eu-e-invoicing-verifactu-sepa-qr\nGitHub SDK & Templates (MIT): https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },

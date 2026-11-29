@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "specgrid-eu-compliance-remote": {
+      "url": "https://eu.specgrid-api.workers.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer SPECGRID-REPLACE-WITH-YOUR-POLAR-KEY"
+      }
+    },
+    "specgrid-eu-compliance-stdio": {
+      "command": "node",
+      "args": ["./mcp/specgrid-mcp-server.mjs"],
+      "env": {
+        "SPECGRID_API_KEY": "SPECGRID-REPLACE-WITH-YOUR-POLAR-KEY"
+      }
+    }
+  }
+}
