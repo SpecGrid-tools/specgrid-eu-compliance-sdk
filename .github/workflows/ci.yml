@@ -31,11 +31,12 @@ jobs:
             console.log('[OK] Valid JSON:', p);
           }
           "
-      - name: Check JS/MJS example syntax and Python client bytecode compilation
+      - name: Check JS/MJS, Python & PHP client syntax
         run: |
           node --check examples/verifactu-quickstart.mjs
           node --check examples/peppol-ubl-quickstart.mjs
           python3 -m py_compile python/specgrid_client.py
+          if command -v php >/dev/null 2>&1; then php -l php/SpecGridClient.php; fi
       - name: Verify live SpecGrid Cloudflare Edge health endpoint
         run: |
           curl -fsS https://eu.specgrid-api.workers.dev/api/v1/health | grep -q '"ok":true'

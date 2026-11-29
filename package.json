@@ -1,7 +1,7 @@
 {
   "name": "@specgrid/eu-compliance-sdk",
-  "version": "1.2.2",
-  "description": "Zero-dependency TypeScript/Node, Python, n8n, Make.com & Postman SDK for AEAT VeriFactu SHA-256 & QR, Peppol UBL 2.1, XRechnung, Facturae 3.2.2, SEPA EPC QR, EU GPSR & IBAN/NIF validation.",
+  "version": "1.3.0",
+  "description": "Zero-dependency TypeScript/Node, Python, PHP, n8n, Make.com & Postman SDK for AEAT VeriFactu SHA-256 & QR, Peppol UBL 2.1, XRechnung, Facturae 3.2.2, SEPA EPC QR, EU GPSR & IBAN/NIF validation.",
   "type": "module",
   "main": "./src/index.ts",
   "repository": {
@@ -26,6 +26,9 @@
     "n8n",
     "make",
     "postman",
+    "php",
+    "laravel",
+    "woocommerce",
     "eu-compliance"
   ],
   "homepage": "https://eu.specgrid-api.workers.dev",

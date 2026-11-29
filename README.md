@@ -1,4 +1,4 @@
-# SpecGrid EU e-Invoicing & Compliance SDK (Node/TypeScript · Python · n8n · Make.com · Postman)
+# SpecGrid EU e-Invoicing & Compliance SDK (Node/TS · Python · PHP · n8n · Make.com · Postman)
 
 [![SDK & Templates CI](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
@@ -65,6 +65,26 @@ sepa = client.generate_sepa_qr(
     remittanceText="Invoice INV-2026/0105"
 )
 print(sepa["payload"])
+```
+
+## Quickstart — PHP 8+ / Laravel / WooCommerce (`0` Dependencies)
+
+```php
+<?php
+require_once __DIR__ . '/php/SpecGridClient.php';
+
+$client = new \SpecGrid\SpecGridClient(apiKey: getenv('SPECGRID_API_KEY'));
+$vf = $client->generateElectronicInvoice([
+    'format' => 'verifactu_registro_alta',
+    'invoiceNumber' => 'INV-2026/0105',
+    'issueDate' => '2026-11-29',
+    'supplier' => ['name' => 'SpecGrid Systems SL', 'taxId' => 'B85905495', 'countryCode' => 'ES'],
+    'customer' => ['name' => 'Cliente SA', 'taxId' => 'A12345674', 'countryCode' => 'ES'],
+    'lines' => [['description' => 'Suscripcion SaaS', 'quantity' => 1, 'unitPrice' => 100.0, 'vatRate' => 21]],
+]);
+
+echo $vf['fingerprintSha256'] . PHP_EOL;
+echo $vf['qrValidationUrl'] . PHP_EOL;
 ```
 
 ## No-Code Templates & API Tools (1-Click Import)
