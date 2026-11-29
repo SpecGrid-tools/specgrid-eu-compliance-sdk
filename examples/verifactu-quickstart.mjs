@@ -1,7 +1,7 @@
 // Run: SPECGRID_API_KEY=SPECGRID-YOUR-KEY node examples/verifactu-quickstart.mjs
 const apiKey = process.env.SPECGRID_API_KEY;
 if (!apiKey) {
-  console.error('Set SPECGRID_API_KEY (from https://specgrid-eu-api.netlify.app/#pricing) before running.');
+  console.error('Set SPECGRID_API_KEY (from https://eu.specgrid-api.workers.dev/#pricing) before running.');
   process.exit(1);
 }
 

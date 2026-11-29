@@ -1,23 +1,31 @@
 {
   "name": "@specgrid/eu-compliance-sdk",
-  "version": "1.1.0",
-  "description": "Zero-dependency TypeScript/Node, Python & n8n SDK for AEAT VeriFactu SHA-256 & QR, Peppol UBL 2.1, Facturae 3.2.2, SEPA EPC QR, EU GPSR & IBAN/NIF validation.",
+  "version": "1.2.2",
+  "description": "Zero-dependency TypeScript/Node, Python, n8n, Make.com & Postman SDK for AEAT VeriFactu SHA-256 & QR, Peppol UBL 2.1, XRechnung, Facturae 3.2.2, SEPA EPC QR, EU GPSR & IBAN/NIF validation.",
   "type": "module",
   "main": "./src/index.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk.git"
+  },
   "keywords": [
     "verifactu",
     "aeat",
     "facturae",
     "peppol",
     "en16931",
+    "xrechnung",
     "ubl",
     "sepa-qr",
     "epc069-12",
+    "girocode",
     "gpsr",
     "iban",
     "nif",
     "cif",
     "n8n",
+    "make",
+    "postman",
     "eu-compliance"
   ],
   "homepage": "https://eu.specgrid-api.workers.dev",

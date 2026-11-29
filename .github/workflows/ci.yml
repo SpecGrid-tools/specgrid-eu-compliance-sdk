@@ -1,0 +1,41 @@
+name: SDK & Workflow Templates CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate JSON workflow templates and Postman collection
+        run: |
+          node -e "
+          const fs = require('fs');
+          for (const p of [
+            'package.json',
+            'n8n/verifactu-sepa-invoice-workflow.json',
+            'make/verifactu-sepa-make-blueprint.json',
+            'postman/specgrid-eu-compliance.postman_collection.json'
+          ]) {
+            JSON.parse(fs.readFileSync(p, 'utf8'));
+            console.log('[OK] Valid JSON:', p);
+          }
+          "
+      - name: Check JS/MJS example syntax and Python client bytecode compilation
+        run: |
+          node --check examples/verifactu-quickstart.mjs
+          node --check examples/peppol-ubl-quickstart.mjs
+          python3 -m py_compile python/specgrid_client.py
+      - name: Verify live SpecGrid Cloudflare Edge health endpoint
+        run: |
+          curl -fsS https://eu.specgrid-api.workers.dev/api/v1/health | grep -q '"ok":true'
