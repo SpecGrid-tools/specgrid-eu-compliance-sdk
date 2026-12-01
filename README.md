@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/specgrid-eu-compliance.svg)](https://www.npmjs.com/package/specgrid-eu-compliance)
 [![PyPI version](https://img.shields.io/pypi/v/specgrid-eu-compliance.svg)](https://pypi.org/project/specgrid-eu-compliance/)
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/dev.workers.specgrid-api.eu/specgrid-eu-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.specgrid-api.eu/specgrid-eu-compliance)
 [![SDK & Templates CI](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
 [![OpenAPI 3.0.3](https://img.shields.io/badge/OpenAPI-3.0.3-blue.svg)](https://eu.specgrid-api.workers.dev/openapi.json)
@@ -73,6 +74,14 @@ Give any LLM coding agent deterministic EU compliance tools (zero hash/math/XML 
 }
 ```
 Exposes all 7 deterministic MCP tools: `verifactu_fingerprint`, `verifactu_verify_chain`, `einvoice_validate`, `einvoice_generate`, `sepa_epc_qr`, `tax_id_validate`, and `gpsr_compliance_pack`.
+
+### Glama MCP Directory & Online Inspector
+
+[![SpecGrid EU Compliance MCP connector](https://glama.ai/mcp/connectors/dev.workers.specgrid-api.eu/specgrid-eu-compliance/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.specgrid-api.eu/specgrid-eu-compliance)
+
+Try **SpecGrid EU Compliance MCP** directly in your browser before installing it via our **[Glama MCP listing](https://glama.ai/mcp/connectors/dev.workers.specgrid-api.eu/specgrid-eu-compliance)**:
+- Browse all 7 deterministic EU compliance tools and inspect the server's quality score & metadata.
+- Test the live Streamable HTTP server online using **[Glama MCP Inspector](https://glama.ai/mcp/inspector)**.
 
 ---
 

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "dev.workers.specgrid-api.eu/specgrid-eu-compliance",
+  "description": "Deterministic European e-invoicing & regulatory compliance MCP server: AEAT VeriFactu SHA-256/QR, Peppol EN 16931 UBL 2.1, Facturae 3.2.2, SEPA EPC069-12 QR, EU GPSR, and IBAN/VAT/NIF validation.",
+  "version": "1.6.1",
+  "repository": {
+    "url": "https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk",
+    "source": "github"
+  },
+  "websiteUrl": "https://eu.specgrid-api.workers.dev/mcp-server-eu-einvoicing-verifactu/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://eu.specgrid-api.workers.dev/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "specgrid-eu-compliance",
+      "version": "1.6.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SPECGRID_API_KEY",
+          "description": "Polar.sh Bearer license key (SPECGRID-...) for authenticated API/MCP calls.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
