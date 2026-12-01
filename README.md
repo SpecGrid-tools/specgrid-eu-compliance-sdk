@@ -1,9 +1,24 @@
 # SpecGrid EU e-Invoicing & Compliance SDK + MCP Server (MCP · Node/TS · Python · PHP · n8n · Make.com)
 
+[![npm version](https://img.shields.io/npm/v/specgrid-eu-compliance.svg)](https://www.npmjs.com/package/specgrid-eu-compliance)
+[![PyPI version](https://img.shields.io/pypi/v/specgrid-eu-compliance.svg)](https://pypi.org/project/specgrid-eu-compliance/)
 [![SDK & Templates CI](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/SpecGrid-tools/specgrid-eu-compliance-sdk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
 [![OpenAPI 3.0.3](https://img.shields.io/badge/OpenAPI-3.0.3-blue.svg)](https://eu.specgrid-api.workers.dev/openapi.json)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
+
+### Quick Install (`0` Dependencies)
+
+```bash
+# Node.js / TypeScript SDK + MCP CLI
+npm install specgrid-eu-compliance
+
+# Python 3 SDK
+pip install specgrid-eu-compliance
+
+# Instant 1-command Stdio MCP Server (no clone required)
+npx -y specgrid-eu-compliance
+```
 
 Zero-dependency official client SDKs, **Postman Collection v2.1**, and ready-to-import **n8n & Make.com automation templates** for the **[SpecGrid EU Compliance API](https://eu.specgrid-api.workers.dev)** (running on Cloudflare Workers with zero payload retention):
 
@@ -43,13 +58,13 @@ Give any LLM coding agent deterministic EU compliance tools (zero hash/math/XML 
 }
 ```
 
-### Option B: Local Zero-Dependency Stdio MCP Bridge (`mcp/specgrid-mcp-server.mjs`)
+### Option B: Local Zero-Dependency Stdio MCP Bridge (1-Command `npx`, No Clone Required)
 ```json
 {
   "mcpServers": {
     "specgrid-eu-compliance": {
-      "command": "node",
-      "args": ["/path/to/specgrid-eu-compliance-sdk/mcp/specgrid-mcp-server.mjs"],
+      "command": "npx",
+      "args": ["-y", "specgrid-eu-compliance"],
       "env": {
         "SPECGRID_API_KEY": "SPECGRID-YOUR-POLAR-KEY"
       }
