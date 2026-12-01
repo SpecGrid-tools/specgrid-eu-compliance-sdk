@@ -1,11 +1,26 @@
 {
   "name": "@specgrid/eu-compliance-sdk",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Zero-dependency MCP Server (Streamable HTTP & stdio), TypeScript/Node, Python, PHP, n8n, Make.com & Postman SDK for AEAT VeriFactu SHA-256 & QR, Peppol UBL 2.1, XRechnung, Facturae 3.2.2, SEPA EPC QR, EU GPSR & IBAN/NIF validation.",
   "type": "module",
   "main": "./src/index.ts",
   "bin": {
     "specgrid-mcp": "./mcp/specgrid-mcp-server.mjs"
+  },
+  "files": [
+    "src/",
+    "mcp/",
+    "python/",
+    "php/",
+    "n8n/",
+    "make/",
+    "postman/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
   },
   "repository": {
     "type": "git",

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "specgrid-eu-compliance"
+version = "1.6.0"
+description = "Zero-dependency Python 3 client for the SpecGrid EU e-Invoicing & Regulatory Compliance API (AEAT VeriFactu, Peppol EN 16931, Facturae, SEPA EPC QR, EU GPSR, IBAN/NIF)."
+readme = "../README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["verifactu", "peppol", "facturae", "sepa-qr", "einvoicing", "gpsr", "iban"]
+
+[tool.setuptools]
+py-modules = ["specgrid_client"]
